@@ -1,0 +1,26 @@
+{
+  "name": "capacitaciones-biosteel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/preparar_despliegue.mjs && vite build",
+    "dev:cloudflare": "npm run build && wrangler pages dev",
+    "datos": "node scripts/parse.mjs && python scripts/importar_respuestas.py && node scripts/preparar_despliegue.mjs",
+    "db:cargar": "wrangler d1 execute capacitaciones-biosteel --remote --file db/schema.sql && wrangler d1 execute capacitaciones-biosteel --remote --file db/historial.sql",
+    "desplegar": "npm run build && wrangler pages deploy dist --project-name seguimiento-capacitaciones --branch main"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.72.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8",
+    "wrangler": "^4.164.0"
+  }
+}

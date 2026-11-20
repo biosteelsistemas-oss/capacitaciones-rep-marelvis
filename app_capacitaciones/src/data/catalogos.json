@@ -1,0 +1,48 @@
+{
+  "procesos": [
+    "Almacen",
+    "Asistencia Tecnica",
+    "Contabilidad",
+    "Facturación",
+    "Gerencia",
+    "Gestión Humana"
+  ],
+  "temas": [
+    "Alimentacion y Emociones",
+    "Anatomia y trauma básico",
+    "Clavo cefalomedular y clavo de reconstruccion de tibia.",
+    "Control del Fuego y uso de Extintores",
+    "feedback y feedfoward",
+    "Feedback Y Feedward",
+    "Gestión y resolución por inexactitudes en el pago",
+    "Identificación de peligros, Análisis y valoración de Riesgo",
+    "Inducción Tarjeta Bink",
+    "Información Exógena",
+    "Inmovilizacion y Vendaje",
+    "Inmovilización y Vendajes",
+    "Instructivo de solicitudes de permisos",
+    "Manejo de tensiones y estrés",
+    "Maxilo",
+    "Planeación y estructuración del SG-SST",
+    "Preparación de pago (viaje seguro)",
+    "Presentación de información financiera",
+    "Primeros Auxilios",
+    "Reporte de Incapacidades",
+    "Ruta certificada Inteligencia Artificial Aplicada",
+    "Sistema de 3,5 Abumac",
+    "Sistema de comando de incidentes"
+  ],
+  "facilitadores": [
+    "ALBERTO MARIO LOZANO RAMOS",
+    "Arl Sura",
+    "Cámara de comercio",
+    "Combarranquilla",
+    "Daniela Salazar",
+    "Daniela Viveros Palacios",
+    "Heisa Buelvas",
+    "Keyla Peréz",
+    "Marelvis Bastidas",
+    "Maria Angelica Parejo",
+    "Maylin Barrios"
+  ]
+}

@@ -1,0 +1,3741 @@
+[
+  {
+    "titulo": "ALIMENTACION Y EMOCIONES",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "Una alimentación inadecuada en el entorno laboral puede influir principalmente en:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Únicamente el peso corporal.",
+          "B. El estado emocional, nivel de energía y desempeño laboral.",
+          "C. La estatura y contextura física.",
+          "D. Solo en enfermedades digestivas."
+        ],
+        "correcta": 1,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de las siguientes situaciones podría relacionarse con una mala gestión emocional en el trabajo?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Mantener hábitos de descanso adecuados.",
+          "B. Consumir agua durante la jornada laboral.",
+          "C. Comer de forma impulsiva debido al estrés o ansiedad.",
+          "D. Realizar pausas activas programadas."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una persona que omite constantemente sus horarios de alimentación podría presentar:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Mayor estabilidad emocional.",
+          "B. Cambios en el estado de ánimo y disminución de concentración.",
+          "C. Incremento automático de energía.",
+          "D. Mejor adaptación al estrés laboral."
+        ],
+        "correcta": 1,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de las siguientes opciones representa un hábito saludable relacionado con el bienestar emocional?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Reemplazar comidas por bebidas energizantes.",
+          "B. Ignorar señales de cansancio durante la jornada.",
+          "C. Mantener una alimentación equilibrada y espacios de descanso.",
+          "D. Consumir alimentos únicamente cuando exista estrés."
+        ],
+        "correcta": 2,
+        "id": "p7",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "El vínculo entre alimentación y emociones se relaciona porque:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Las emociones no tienen relación con los hábitos alimenticios.",
+          "B. Algunos estados emocionales pueden modificar la manera de alimentarse.",
+          "C. La alimentación solo afecta el sistema digestivo.",
+          "D. Comer saludable elimina completamente el estrés laboral."
+        ],
+        "correcta": 1,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un colaborador presenta cansancio constante, irritabilidad y dificultad para concentrarse durante la jornada. ¿Cuál podría ser un factor asociado?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Mantener una hidratación adecuada.",
+          "B. Tener pausas activas frecuentes.",
+          "C. Saltarse comidas y manejar altos niveles de estrés.",
+          "D. Dormir adecuadamente."
+        ],
+        "correcta": 2,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de las siguientes acciones contribuye de mejor manera a fortalecer hábitos saludables en el trabajo?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Consumir alimentos ultraprocesados para ahorrar tiempo.",
+          "B. Establecer horarios de alimentación y reconocer señales emocionales.",
+          "C. Evitar completamente las pausas laborales.",
+          "D. Reemplazar comidas principales por café."
+        ],
+        "id": "p10",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Desde el enfoque de bienestar laboral, gestionar adecuadamente las emociones permite:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Disminuir únicamente el consumo de alimentos.",
+          "B. Mejorar la convivencia, productividad y toma de decisiones.",
+          "C. Eliminar totalmente los conflictos laborales.",
+          "D. Evitar cualquier tipo de estrés."
+        ],
+        "correcta": 1,
+        "id": "p11",
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "alimentacion-y-emociones"
+  },
+  {
+    "titulo": "CONTROL DE ASISTENCIA A CAPACITACIÓN",
+    "puntosTotal": null,
+    "codigo": "FOR-GH-007",
+    "version": "01",
+    "preguntas": [
+      {
+        "texto": "Tema de Capacitación",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "temas",
+        "permiteOtro": true,
+        "id": "p1"
+      },
+      {
+        "texto": "Facilitador",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "facilitadores",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "Nombre y Apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p3"
+      },
+      {
+        "texto": "Identificación",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p4"
+      },
+      {
+        "texto": "Dependencia a la que pertenece",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p5"
+      },
+      {
+        "texto": "Ciudad",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Barranquilla",
+          "Cali",
+          "Santa Marta",
+          "Cartagena"
+        ],
+        "id": "p6"
+      },
+      {
+        "texto": "Cargo",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p7"
+      },
+      {
+        "texto": "Correo electrónico",
+        "tipo": "correo",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p8"
+      }
+    ],
+    "id": "control-de-asistencia-a-capacitacion"
+  },
+  {
+    "titulo": "EVALUACIÓN DE CAPACITACIONES",
+    "puntosTotal": null,
+    "codigo": "FOR-GH-015",
+    "version": "02",
+    "preguntas": [
+      {
+        "texto": "Nombre y Apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Tema",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "temas",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p3"
+      },
+      {
+        "texto": "EVALUACION DEL CONTENIDO",
+        "tipo": "matriz",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Completamente en desacuerdo",
+          "En desacuerdo",
+          "Ni de acuerdo ni en desacuerdo",
+          "De acuerdo",
+          "Completamente de acuerdo"
+        ],
+        "seccion": {
+          "nombre": "Sección 2",
+          "descripcion": "Seleccione la afirmación que refleje mejor su opinión frente a las siguientes preguntas"
+        },
+        "filas": [
+          "Los objetivos de la capacitación fueron presentados al inicio de la misma y estos se han cumplido satisfactoriamente.",
+          "Los contenidos de la capacitación responden a los objetivos planteados y satisfacen las expectativas de las mismas.",
+          "El nivel de profundidad de los contenidos de la capacitación ha sido adecuado."
+        ],
+        "id": "p4"
+      },
+      {
+        "texto": "EVALUACIÓN DE LA METODOLOGÍA",
+        "tipo": "matriz",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Completamente en desacuerdo",
+          "En desacuerdo",
+          "Ni de acuerdo ni en desacuerdo",
+          "De acuerdo",
+          "Completamente de acuerdo"
+        ],
+        "filas": [
+          "La capacitación está estructurada de modo y comprensible, siendo adecuado su contenido teórico y práctico.",
+          "La duración de la capacitación ha sido adecuada y se ha ajustado a los contenidos y objetivos de las mismas.",
+          "El material entregado en la capacitación ha sido útil, adecuado, claro y acorde con los objetivos y contenidos de las mismas."
+        ],
+        "id": "p5"
+      },
+      {
+        "texto": "EVALUACIÓN DE UTILIDAD Y APLICABILIDAD",
+        "tipo": "matriz",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Completamente en desacuerdo",
+          "En desacuerdo",
+          "Ni de acuerdo ni en desacuerdo",
+          "De acuerdo",
+          "Completamente de acuerdo"
+        ],
+        "filas": [
+          "La capacitación le ha aportado conocimientos nuevos cumpliendo con sus expectativas de aprendizaje.",
+          "La duración de la capacitación ha sido adecuada y se ha ajustado a los contenidos y objetivos de la misma.",
+          "El material entregado en la capacitación ha sido útil, adecuado, claro y acorde con los objetivos y contenidos de la misma."
+        ],
+        "id": "p6"
+      },
+      {
+        "texto": "EVALUACIÓN DEL FACILITADOR O DOCENTE",
+        "tipo": "matriz",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Completamente en desacuerdo",
+          "En desacuerdo",
+          "Ni de acuerdo ni en desacuerdo",
+          "De acuerdo",
+          "Completamente de acuerdo"
+        ],
+        "filas": [
+          "El facilitador o docente tiene dominio, conocimiento de la materia, facilitando el aprendizaje de los participantes.",
+          "El facilitador o docente ha expuesto los temas con claridad, respondiendo adecuadamente a las inquietudes planteadas.",
+          "El facilitador o docente ha desarrollado el curso de manera amena, participativa, mostrando capacidad pedagógica."
+        ],
+        "id": "p7"
+      },
+      {
+        "texto": "Observaciones",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": false,
+        "opciones": [],
+        "id": "p8"
+      }
+    ],
+    "id": "evaluacion-de-capacitaciones"
+  },
+  {
+    "titulo": "ABUMAC SISTEMS DE 3,5",
+    "puntosTotal": 62.5,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "Ciudad",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Barranquilla",
+          "Cali",
+          "Cartagena",
+          "Santa marta"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p4"
+      },
+      {
+        "texto": "¿Cuál es la longitud de la placa más larga para húmero proximal?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "12 cm",
+          "16 cm",
+          "20 cm",
+          "24 cm"
+        ],
+        "id": "p5",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿El proveedor ABUMAC maneja la placa posteromedial de tibia proximal?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "id": "p6",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿ que sistema maneja la placa de humero distal?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "2.8MM - 3.0MM",
+          "2.7MM - 3.5MM",
+          "2.7MM - 3.0MM",
+          "2,8MM - 3.5MM"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Que tipo de tornillos tiene longitudes que van desde 12mm hasta 24mm en la referencia mostrada",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Tornillo Bloqueado 2.7mm",
+          "Tornillo Bloqueado 5.0mm",
+          "Tornillo Esponjoso 6.5mm",
+          "Tornillo Canulado 6.5mm"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles son las medidas disponibles del tornillo de cierre para el clavo de reconstrucción de tibia?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "5 mm, 10 mm y 15 mm",
+          "10 mm, 15 mm y 0 mm",
+          "0 mm, 5 mm y 10 mm"
+        ],
+        "id": "p9"
+      }
+    ],
+    "id": "abumac-sistems-de-3-5"
+  },
+  {
+    "titulo": "MAXILO",
+    "puntosTotal": 62.5,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "Ciudad",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Barranquilla",
+          "Cali",
+          "Cartagena",
+          "Santa marta"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p4"
+      },
+      {
+        "texto": "Selección del sistema — Un cirujano necesita realizar una fijación en una zona de alta exigencia funcional de la mandíbula. ¿Cuál de los siguientes sistemas está diseñado para utilizar tornillos de mayor diámetro y placas de mayor espesor?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Micro",
+          "Mid",
+          "Mini",
+          "Maxi"
+        ],
+        "id": "p5",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Te solicitan una placa Maxi Locking de reconstrucción mandibular, bilateral, de 25 agujeros y 2,5 mm de espesor. ¿Cuál es la referencia correcta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "24-RM-025",
+          "24L-RM-025",
+          "24L-RS-025",
+          "24L-RR-020"
+        ],
+        "id": "p6",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un asesor encuentra una placa Mini de color azul y otra de color dorado. ¿Cuál afirmación es correcta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "La azul es flexible y la dorada es maleable.",
+          "La azul es maleable y la dorada es rígida.",
+          "La azul es rígida y la dorada es flexible.",
+          "El color no tiene relación con las características de la placa."
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Durante una cirugía de reconstrucción mandibular con sistema Maxi, se necesita realizar una perforación con una broca J-Latch de Ø2,0 mm y stop de 24 mm. ¿Qué referencia debe solicitar el instrumentador?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "112-MX-201",
+          "112-MX-202",
+          "112-MX-301",
+          "112-MX-302"
+        ],
+        "id": "p8",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué el catálogo recomienda realizar la perforación piloto a las RPM mínimas?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Para aumentar la longitud efectiva del tornillo.",
+          "Para facilitar el acople entre la placa y el tornillo.",
+          "Para disminuir el riesgo de necrosis térmica.",
+          "Para evitar que el tornillo se convierta en locking."
+        ],
+        "id": "p9",
+        "correcta": 2,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "maxilo"
+  },
+  {
+    "titulo": "Actualización de indicadores de Facturación",
+    "puntosTotal": 75,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuál es la meta del indicador \"Valor facturado / Valor de gastos de cirugías realizadas\"?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "≥ 70%",
+          "≥ 85%",
+          "< 3%",
+          "≥ 95%"
+        ],
+        "id": "p4"
+      },
+      {
+        "texto": "¿Qué mide el indicador \"Tiempo de facturación 0–5 días\"?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "El porcentaje de facturas anuladas",
+          "El porcentaje de facturas glosadas por EPS",
+          "El porcentaje de pedidos facturados dentro de los primeros 5 días",
+          "El valor total de las cirugías"
+        ],
+        "id": "p5"
+      },
+      {
+        "texto": "¿Cuál es la meta del indicador de facturas anuladas?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Menor al 3%",
+          "Mayor al 50%",
+          "Mayor al 85%",
+          "Igual al 10%"
+        ],
+        "id": "p6"
+      },
+      {
+        "texto": "¿Cuál de estos indicadores se mantiene del esquema anterior?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "% Facturas anuladas",
+          "% Facturas glosadas por EPS",
+          "% Cumplimiento de facturación y radicado",
+          "Tiempo de facturación 0–5 días"
+        ],
+        "id": "p7"
+      },
+      {
+        "texto": "¿Quién es el responsable de los tres indicadores?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "El Líder de Facturación",
+          "El Gerente General",
+          "El área de Contabilidad",
+          "Cada auxiliar por separado"
+        ],
+        "id": "p8"
+      },
+      {
+        "texto": "¿Con qué frecuencia se miden estos indicadores?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Diaria",
+          "Semanal",
+          "Mensual",
+          "Anual"
+        ],
+        "id": "p9"
+      }
+    ],
+    "id": "actualizacion-de-indicadores-de-facturacion"
+  },
+  {
+    "titulo": "Ruta certificada Inteligencia Artificial Aplicada",
+    "puntosTotal": 75,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué caracteriza a un agente inteligente?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Solo responde preguntas con texto fijo",
+          "Percibe, decide y actúa para lograr un objetivo",
+          "Es una hoja de cálculo con fórmulas",
+          "Solo sirve para enviar correos masivos"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es un ejemplo de herramienta que un agente puede usar?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Buscar en internet o consultar una base de datos",
+          "Apagar el computador del usuario sin permiso",
+          "Cambiar el idioma del teclado",
+          "Ninguna, los agentes no usan herramientas"
+        ],
+        "id": "p5",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué es n8n?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Un modelo de lenguaje de Google",
+          "Una red social profesional",
+          "Una plataforma de automatización de flujos con editor visual de nodos",
+          "Un chatbot exclusivo para WhatsApp"
+        ],
+        "id": "p6",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Para qué sirve principalmente un chatbot de pre-venta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Para diseñar logotipos",
+          "Para atender dudas y captar clientes a cualquier hora",
+          "Para contabilizar la nómina",
+          "Para reparar equipos"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "En un sistema Claude multiagente, ¿qué hace el agente coordinador?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Divide la tarea y reparte subtareas entre agentes especializados",
+          "Borra los resultados de los demás agentes",
+          "Trabaja siempre solo, sin ayuda",
+          "Solo guarda archivos"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "En Zapier, ¿qué es un \"Zap\"?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Un tipo de modelo de lenguaje",
+          "Una automatización que ejecuta acciones cuando ocurre un disparador",
+          "Un antivirus",
+          "Un navegador web"
+        ],
+        "id": "p9",
+        "correcta": 1,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "ruta-certificada-inteligencia-artificial-aplicada"
+  },
+  {
+    "titulo": "PRIMEROS AUXILIOS BASICOS",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "Los primeros auxilios se definen como",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Cuidados inmediatos, temporales y no médicos",
+          "atención tardía, y temporal de atención",
+          "Acciones que no salva guardan la vida de las personas",
+          "Todas las anteriores"
+        ],
+        "id": "p4",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles son los principios de los primeros auxilios?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Cubrir con gasa, correr, proteger",
+          "Alertar, abandonar, negligencia",
+          "Proteger, alertar, socorrer",
+          "Trasladar al lesionado"
+        ],
+        "id": "p5",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Los signos vitales son",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Un desgarro muscular, fractura, pulso, RCP",
+          "Parpadear, respiración, presión Arterial, desgarro muscular",
+          "Pulso, respiración, temperatura, reflejo pupilar. presión arterial",
+          "RCP, presión arterial, desgarro, respiración, herida"
+        ],
+        "id": "p6",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Mencione 4 tipos de heridas",
+        "tipo": "texto",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p7"
+      },
+      {
+        "texto": "La hemorragia arterial se caracteriza por",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Sangre oscura y salida lenta",
+          "Sangrado por capilar",
+          "Sangre roja brillante y salida pulsátil",
+          "Ausencia de sangrado"
+        ],
+        "id": "p8",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Responda Verdadero o Falso según corresponda",
+        "tipo": "matriz",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "filas": [
+          "Ante una fractura se debe intentar acomodar el hueso",
+          "La presión directa ayuda a controlar hemorragias externas",
+          "Las heridas siempre deben limpiarse antes de cubrirse",
+          "La inmovilización es parte del manejo inicial de una fractura"
+        ],
+        "id": "p9"
+      },
+      {
+        "texto": "Mencione tipos de fracturas",
+        "tipo": "texto",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p10"
+      },
+      {
+        "texto": "Mencione tipos de quemaduras",
+        "tipo": "texto",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p11"
+      }
+    ],
+    "id": "primeros-auxilios-basicos"
+  },
+  {
+    "titulo": "PLANEACION Y ESTRUCTURA DE SG-SST",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "Según el Decreto 1072 de 2015, el SG-SST debe ser entendido como:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Un programa opcional para empresas grandes únicamente.",
+          "B. Un sistema orientado únicamente a investigar accidentes laborales.",
+          "C. Un proceso lógico y por etapas basado en mejora continua para anticipar, reconocer, evaluar y controlar riesgos.",
+          "D. Un documento que solo debe actualizarse cuando ocurra un accidente."
+        ],
+        "correcta": 2,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el objetivo principal de la identificación de peligros y valoración de riesgos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Aumentar la carga laboral del trabajador.",
+          "B. Sancionar empleados que incumplen normas.",
+          "C. Detectar condiciones inseguras para prevenir accidentes y enfermedades laborales.",
+          "D. Elaborar únicamente informes estadísticos."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes documentos es obligatorio dentro de la planeación del SG-SST?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. El plan de trabajo anual en SST.",
+          "B. El manual de ventas de la empresa.",
+          "C. El reglamento interno de parqueadero.",
+          "D. El organigrama financiero."
+        ],
+        "correcta": 0,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La Resolución 0312 de 2019 establece principalmente:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Las normas de tránsito para empresas.",
+          "B. Los estándares mínimos del SG-SST.",
+          "C. Las funciones del área contable.",
+          "D. Los salarios mínimos de los trabajadores."
+        ],
+        "correcta": 1,
+        "id": "p7",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el objetivo principal de la identificación de peligros y valoración de riesgos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Aumentar la carga laboral del trabajador.",
+          "B. Sancionar empleados que incumplen normas.",
+          "C. Detectar condiciones inseguras para prevenir accidentes y enfermedades laborales.",
+          "D. Elaborar únicamente informes estadísticos."
+        ],
+        "correcta": 2,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Quién tiene la responsabilidad principal de implementar el SG-SST en la empresa?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Solo la ARL.",
+          "B. Únicamente el COPASST.",
+          "C. Todos los trabajadores externos.",
+          "D. El empleador o representante legal."
+        ],
+        "correcta": 3,
+        "id": "p9",
+        "claveFuente": "txt"
+      },
+      {
+        "texto": "¿Cuál de las siguientes acciones hace parte de la mejora continua del SG-SST?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Ignorar incidentes menores.",
+          "B. Realizar seguimiento y establecer acciones correctivas.",
+          "C. Suspender todas las capacitaciones.",
+          "D. Eliminar los reportes de accidentes."
+        ],
+        "correcta": 1,
+        "id": "p10",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué busca principalmente la auditoría del SG-SST?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Verificar el funcionamiento y cumplimiento del sistema.",
+          "B. Sancionar automáticamente a los trabajadores.",
+          "C. Reemplazar las capacitaciones.",
+          "D. Eliminar documentos internos."
+        ],
+        "correcta": 0,
+        "id": "p11",
+        "claveFuente": "txt"
+      }
+    ],
+    "id": "planeacion-y-estructura-de-sg-sst"
+  },
+  {
+    "titulo": "SISTEMA DE COMANDO DE INCIDENTES",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuál es el principal objetivo de una brigada de emergencias?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Realizar actividades recreativas.",
+          "B. Ejecutar procedimientos para prevenir y atender emergencias.",
+          "C. Reemplazar a los organismos de socorro.",
+          "D. Supervisar únicamente el cumplimiento de horarios."
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un incidente se define como:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Un evento que genera lesiones o muerte.",
+          "B. Una emergencia médica de alto riesgo.",
+          "C. Un evento imprevisto sin consecuencias directas para la salud de las personas.",
+          "D. Un desastre natural de gran magnitud."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Según el perfil del brigadista, una característica fundamental es:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Conocer únicamente las normas de tránsito.",
+          "B. Tener experiencia en todas las áreas de la empresa.",
+          "C. Capacidad para actuar bajo presión y controlar sus emociones.",
+          "D. Actuar de manera organizada para controlar la emergencia."
+        ],
+        "correcta": 2,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes es un equipo operativo de emergencias?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Comité de emergencias.",
+          "B. Equipo de evacuación.",
+          "C. Área administrativa.",
+          "D. Comité de convivencia."
+        ],
+        "correcta": 1,
+        "id": "p7",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Durante una emergencia, una función de la brigada es:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Ejecutar los procedimientos operativos normalizados (PON).",
+          "B. Realizar auditorías internas.",
+          "B. Elaborar presupuestos anuales.",
+          "C. Gestionar vacaciones del personal."
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué significa la sigla SCI?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Sistema de Control Interno.",
+          "B. Sistema de Comando de Incidentes.",
+          "C. Servicio de Coordinación Institucional.",
+          "D. Sistema Central de Información."
+        ],
+        "correcta": 1,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es una de las funciones del área de Logística dentro del SCI?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Atender lesionados directamente.",
+          "B. Elaborar comunicados de prensa.",
+          "C. Proporcionar instalaciones, servicios y suministros de apoyo.",
+          "D. Dirigir las evacuaciones."
+        ],
+        "correcta": 2,
+        "id": "p10",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué representa el ACV dentro del Sistema Comando de Incidentes?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Área de Control Vehicular.",
+          "B. Área de Concentración de Víctimas.",
+          "C. Área de Comunicación Visual.",
+          "D. Área de Control de Visitantes."
+        ],
+        "correcta": 1,
+        "id": "p11",
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "sistema-de-comando-de-incidentes"
+  },
+  {
+    "titulo": "IMPORTANCIA DE LA ADECUADA SELECCION Y USO DE HERRAMIENTAS MANUALES",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuál es uno de los principales beneficios de utilizar la herramienta adecuada para cada tarea?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Porque mejora la seguridad y la eficiencia.",
+          "B. Porque reduce el tiempo de descanso.",
+          "C. Porque evita el uso de EPP.",
+          "D. Porque aumenta el peso de la herramienta."
+        ],
+        "correcta": 0,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué puede ocurrir al utilizar una herramienta en mal estado?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Se mejora la productividad.",
+          "B. Se reducen los riesgos.",
+          "C. Se incrementa la posibilidad de accidentes.",
+          "D. Se facilita el trabajo."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Antes de utilizar una herramienta manual, se recomienda:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Prestarla a un compañero.",
+          "B. Inspeccionarla para verificar su estado.",
+          "C. Modificarla según la necesidad.",
+          "D. Guardarla inmediatamente."
+        ],
+        "correcta": 1,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es un beneficio de realizar una correcta selección de herramientas?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Disminuye la seguridad.",
+          "B. Aumenta los errores en el trabajo.",
+          "C. Mejora la productividad y la seguridad.",
+          "D. Elimina la necesidad de capacitación."
+        ],
+        "correcta": 2,
+        "id": "p7",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es una práctica segura al usar herramientas manuales?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Utilizar cualquier herramienta disponible.",
+          "B. Aplicar fuerza excesiva.",
+          "C. Seguir las instrucciones y procedimientos de seguridad.",
+          "D. Trabajar sin revisar la herramienta."
+        ],
+        "correcta": 2,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué debe hacerse cuando una herramienta presenta daños o defectos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Continuar utilizándola con precaución.",
+          "B. Repararla de manera improvisada.",
+          "C. Reportarla y retirarla de uso.",
+          "D. Compartirla con otro trabajador."
+        ],
+        "correcta": 2,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes aspectos contribuye a prevenir accidentes?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Utilizar herramientas adecuadas y en buen estado.",
+          "B. Trabajar con prisa.",
+          "C. Omitir las inspecciones.",
+          "D. No usar EPP."
+        ],
+        "correcta": 0,
+        "id": "p10",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué relación existe entre el uso adecuado de herramientas y el bienestar del trabajador?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. No tienen relación.",
+          "B. Puede ayudar a reducir lesiones y fatiga.",
+          "C. Aumenta los riesgos laborales.",
+          "D. Solo influye en la calidad del trabajo."
+        ],
+        "correcta": 1,
+        "id": "p11",
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "importancia-de-la-adecuada-seleccion-y-uso-de-herramientas-manuales"
+  },
+  {
+    "titulo": "ANATOMIA Y TRAUMA BASICO",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "Que es el esqueleto humano",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Es una estructura externa del cuerpo humano",
+          "Es la estructura interna del cuerpo humano",
+          "Es la estructura lateral del cuerpo humano",
+          "Ninguna de las anteriores"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La principal función del esqueleto humano es",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Soporte del cuerpo",
+          "Movimiento",
+          "Protección de órganos",
+          "Todas las anteriores"
+        ],
+        "id": "p5",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuántos huesos tiene el esqueleto humano?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "106",
+          "306",
+          "206",
+          "226"
+        ],
+        "id": "p6",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "El esqueleto se divide en",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Esqueleto medial y lateral",
+          "Esqueleto articular y no articular",
+          "Esqueleto axial y apendicular",
+          "Ninguna de las anteriores"
+        ],
+        "id": "p7",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un tornillo es un dispositivo médico que se utiliza para fijar fragmentos óseos cuando hay una fractura, una osteotomía o una cirugía reconstructiva.",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Según el tipo de tornillo, estos pueden ser",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "De esponjosa, corticales",
+          "Tracción",
+          "Autorroscante, no autorroscante",
+          "Todos los anteriores"
+        ],
+        "id": "p9",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes dispositivos médicos se utiliza para fracturas en clavícula?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Placas anatómicas en S",
+          "Placas de reconstrucción 3.5 mm",
+          "Clavos endomedulares flexibles",
+          "Todas las anteriores"
+        ],
+        "id": "p10",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Las placas de fémur distal tienen lateralidad, derechas e izquierdas.",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "id": "p11",
+        "correcta": 0,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "anatomia-y-trauma-basico"
+  },
+  {
+    "titulo": "EVALUACIÓN REPORTE DE INCAPACIDADES",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué debe hacer un colaborador cuando recibe una incapacidad médica?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Esperar hasta regresar al trabajo para informarla",
+          "Reportarla oportunamente a su jefe inmediato y/o al área encargada según el procedimiento interno",
+          "Enviarla únicamente a un compañero de trabajo",
+          "Guardarla hasta que Recursos Humanos la solicite"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿En qué momento debe informar una incapacidad si no puede asistir a trabajar?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Al finalizar la incapacidad",
+          "Cuando tenga tiempo durante el día",
+          "Tan pronto como conozca la imposibilidad de asistir a la jornada laboral",
+          "Después de tres días de ausencia"
+        ],
+        "id": "p5",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el canal adecuado para reportar una incapacidad?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "El canal definido por la empresa (jefe inmediato, Gestión Humana, plataforma, correo u otro establecido)",
+          "Redes sociales personales",
+          "Solo mensajes a compañeros",
+          "Ninguno, porque la incapacidad del médico es suficiente"
+        ],
+        "id": "p6",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué información debe entregar el colaborador al reportar una incapacidad?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Solo su nombre",
+          "Fecha de inicio, fecha de finalización y soporte de incapacidad cuando aplique",
+          "Únicamente la razón médica detallada",
+          "Ninguna información"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Si un colaborador recibe una incapacidad durante una consulta médica, ¿qué debe hacer?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Informar la incapacidad siguiendo el procedimiento establecido por la empresa",
+          "Esperar a que alguien más la reporte",
+          "Presentarse a trabajar aunque tenga incapacidad",
+          "Avisar solo cuando termine la incapacidad"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante reportar la incapacidad dentro de los tiempos establecidos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Para facilitar la gestión administrativa, control de ausentismo y trámites correspondientes",
+          "Porque es opcional",
+          "Solo para recibir felicitaciones",
+          "No tiene ninguna importancia"
+        ],
+        "id": "p9",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Si la empresa solicita radicar la incapacidad físicamente, el colaborador debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Entregarla en el lugar y plazo indicado por la empresa",
+          "Guardarla hasta fin de año",
+          "Enviarla con otro colaborador sin autorización",
+          "No entregarla porque ya fue emitida por un médico"
+        ],
+        "id": "p10",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué debe hacer el colaborador si la incapacidad tiene errores (fechas, datos, información incompleta)?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Modificarla personalmente",
+          "Solicitar la corrección al prestador de salud o entidad correspondiente y reportar la novedad",
+          "Presentarla igual sin informar",
+          "Desecharla"
+        ],
+        "id": "p11",
+        "correcta": 1,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "evaluacion-reporte-de-incapacidades"
+  },
+  {
+    "titulo": "EVALUACIÓN DE SOLICITUDES DE PERMISOS",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cual es el tiempo mínimo con el que un colaborador debe presentar su solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 20,
+        "obligatoria": true,
+        "opciones": [
+          "El mismo día del permiso",
+          "24 horas antes",
+          "48 horas antes",
+          "Una semana antes"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Quien debe velar y aprobar la solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 20,
+        "obligatoria": true,
+        "opciones": [
+          "El área de Recursos Humanos",
+          "El jefe inmediato",
+          "Un compañero de trabajo",
+          "El comité de Bienestar"
+        ],
+        "id": "p5",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿cual es la forma correcta de marcar la solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 20,
+        "obligatoria": true,
+        "opciones": [
+          "Verbalmente al jefe",
+          "Por correo electrónico sin formato",
+          "En el formulario inicial establecido",
+          "En un mensaje de Whatsapp"
+        ],
+        "id": "p6",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Que debe incluir siempre el colaborador en su solicitud?",
+        "tipo": "opcion",
+        "puntos": 20,
+        "obligatoria": true,
+        "opciones": [
+          "El motivo del permiso",
+          "El nombre de un compañero que lo reemplazará",
+          "Una copia de su documento de identidad",
+          "La firma del jefe inmediato"
+        ],
+        "id": "p7",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Que ocurre si un colaborador no respeta los tiempos estipulados para la solicitud?",
+        "tipo": "opcion",
+        "puntos": 20,
+        "obligatoria": true,
+        "opciones": [
+          "El permiso se aprueba automaticamente",
+          "El permiso puede ser rechazado",
+          "El colaborador recibe un bono de puntualidad",
+          "No ocurre nada"
+        ],
+        "id": "p8",
+        "correcta": 1,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "evaluacion-de-solicitudes-de-permisos"
+  },
+  {
+    "titulo": "INFORMACIÓN EXOGENA",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es la Información Exógena?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Un informe interno de vacaciones de los colaboradores",
+          "Un reporte de información que algunas personas o empresas deben entregar a la autoridad tributaria sobre operaciones realizadas",
+          "Un documento para solicitar permisos laborales",
+          "Un reporte de inventario únicamente"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el objetivo principal de la Información Exógena?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Informar a la autoridad tributaria datos relevantes para procesos de fiscalización y control",
+          "Reemplazar la declaración de renta",
+          "Solicitar aumento salarial",
+          "Registrar incapacidades médicas"
+        ],
+        "id": "p5",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Quién puede estar obligado a reportar Información Exógena?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Únicamente personas naturales sin actividad económica",
+          "Personas naturales o jurídicas que cumplan con los requisitos establecidos por la autoridad tributaria",
+          "Solo los colaboradores nuevos",
+          "Ninguna empresa"
+        ],
+        "id": "p6",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Cuando un área de la empresa solicita información para preparar reportes tributarios, el colaborador debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Entregar la información solicitada dentro del tiempo establecido y con datos correctos",
+          "Enviarla cuando tenga disponibilidad",
+          "Entregar información incompleta",
+          "Negarse porque no corresponde a su cargo"
+        ],
+        "id": "p7",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante que la información entregada sea correcta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Porque errores u omisiones pueden generar inconsistencias en los reportes tributarios",
+          "Porque no tiene impacto alguno",
+          "Porque solo sirve para archivo interno",
+          "Porque reemplaza contratos laborales"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Qué tipo de información puede hacer parte de los reportes de Información Exógena?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Datos de operaciones económicas, pagos, ingresos, compras u otra información requerida",
+          "Opiniones personales de los colaboradores",
+          "Actividades recreativas de la empresa",
+          "Preferencias personales"
+        ],
+        "id": "p9",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Si un colaborador detecta un error en la información enviada para un reporte exógeno, debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Informarlo oportunamente al área responsable para realizar la corrección correspondiente",
+          "Ignorarlo",
+          "Modificar documentos sin autorización",
+          "Eliminar la información"
+        ],
+        "id": "p10",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Los plazos para entregar información relacionada con Información Exógena deben",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Cumplirse según los cronogramas definidos por la empresa y la autoridad tributaria",
+          "Cumplirse solo cuando sea conveniente",
+          "Ser opcionales",
+          "Definirse después del vencimiento"
+        ],
+        "id": "p11",
+        "correcta": 0,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "informacion-exogena"
+  },
+  {
+    "titulo": "DIPLOMADO EN SEGURIDAD SOCIAL, NOMINA Y PRESTACIONES SOCIALES",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuál es el principal objetivo de una adecuada liquidación de nómina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Garantizar el pago correcto de salarios y obligaciones laborales conforme a la normatividad vigente.",
+          "B. Aumentar las deducciones realizadas al trabajador.",
+          "C. Reducir los costos laborales de la empresa.",
+          "D. Calcular únicamente el salario básico."
+        ],
+        "correcta": 0,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes conceptos hace parte de las prestaciones sociales?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Retención en la fuente.",
+          "B. Cesantías.",
+          "C. Salud.",
+          "D. Pensión."
+        ],
+        "correcta": 1,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un error en la liquidación de la nómina puede generar principalmente:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Mayor motivación en los trabajadores.",
+          "B. Incremento automático de la productividad.",
+          "C. Reducción de impuestos.",
+          "D. Incumplimientos legales y reclamaciones laborales."
+        ],
+        "id": "p6",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es la finalidad del Sistema de Seguridad Social Integral?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Aumentar la productividad de las empresas.",
+          "B. Controlar únicamente la contratación.",
+          "C. Proteger a los trabajadores frente a riesgos y contingencias durante su vida laboral.",
+          "D. Administrar exclusivamente los aportes para pensión."
+        ],
+        "correcta": 2,
+        "id": "p7",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un colaborador detecta que durante dos meses no se realizaron sus aportes al sistema de seguridad social. ¿Cuál sería la actuación más adecuada de la empresa?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Corregir el error y realizar los aportes conforme a la normatividad vigente.",
+          "B. Esperar el cierre del año para regularizar la situación.",
+          "C. Compensar el valor en la prima de servicios.",
+          "D. No realizar ninguna acción mientras el trabajador no presente una reclamación."
+        ],
+        "correcta": 0,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es uno de los beneficios de una correcta administración de la nómina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Disminuir los derechos laborales.",
+          "B. Garantizar el cumplimiento legal y generar confianza entre empresa y trabajador.",
+          "C. Evitar el pago de prestaciones sociales.",
+          "D. Reducir la afiliación al sistema de seguridad social."
+        ],
+        "correcta": 1,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante que el personal de talento humano conozca la normatividad laboral vigente?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Para reemplazar a las entidades de control.",
+          "B. Para modificar libremente los contratos laborales.",
+          "C. Porque permite gestionar correctamente los procesos laborales y prevenir incumplimientos legales.",
+          "D. Porque elimina la necesidad de auditorías."
+        ],
+        "correcta": 2,
+        "id": "p10",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una empresa liquida incorrectamente las prestaciones sociales de varios trabajadores. ¿Cuál podría ser una consecuencia?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Mejorar la satisfacción laboral.",
+          "B. Reducir automáticamente las obligaciones legales.",
+          "C. Obtener beneficios tributarios.",
+          "D. Sanciones, reclamaciones y posibles procesos legales."
+        ],
+        "id": "p11",
+        "correcta": 3,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "diplomado-en-seguridad-social-nomina-y-prestaciones-sociales"
+  },
+  {
+    "titulo": "LOGISTICA Y ORGANIZACIÓN E INVENTARIO",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Que es un Inventario?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "El registro y control de los bienes, materiales o productos de una organización",
+          "Una lista de empleados de la empresa",
+          "Un documento para registrar las ventas",
+          "Un informe financiero"
+        ],
+        "id": "p4",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el principal objetivo de la logística?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Incrementar los costos operativos",
+          "Garantizar el flujo eficiente de materiales, productos e información desde su origen hasta su destino",
+          "Comprar materiales sin planificación",
+          "Almacenar productos sin control"
+        ],
+        "id": "p5",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una adecuada organización del inventario permite",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Localizar rápidamente los materiales",
+          "Reducir pérdidas y deterioros",
+          "Mantener un control de las existencias",
+          "Optimizar el tiempo de trabajo",
+          "Todas las anteriores"
+        ],
+        "id": "p6",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué información debe registrarse al ingresar un producto al inventario?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Nombre del producto, cantidad, fecha de ingreso y responsable",
+          "Solo el nombre del producto",
+          "Únicamente el precio",
+          "Ninguna de las anteriores"
+        ],
+        "id": "p7",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante realizar inventarios periódicos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Para verificar que las existencias físicas coincidan con los registros",
+          "Para aumentar el número de productos almacenados",
+          "Para eliminar los controles internos",
+          "Para evitar el uso de formatos"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué puede ocasionar un mal control de inventarios?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Pérdida de materiales",
+          "Compras innecesarias",
+          "Desabastecimiento",
+          "Errores en la planificación",
+          "Todas las anteriores"
+        ],
+        "id": "p9",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de las siguientes acciones contribuye a una buena gestión logística?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Mantener los materiales identificados y organizados",
+          "Almacenar productos sin clasificación",
+          "No registrar las salidas de materiales",
+          "Omitir las inspecciones periódicas"
+        ],
+        "id": "p10",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Los productos deben almacenarse considerando",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Rotación",
+          "Condiciones de conservación",
+          "Seguridad",
+          "Todas las anteriores"
+        ],
+        "id": "p11",
+        "correcta": 3,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "logistica-y-organizacion-e-inventario"
+  },
+  {
+    "titulo": "TALLER PRACTICO DE IA APLICA A RECURSOS HUMANOS",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuál considera que es uno de los principales usos de la inteligencia artificial en Recursos Humanos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Reemplazar completamente al personal de RR. HH.",
+          "B. Automatizar tareas y apoyar la toma de decisiones.",
+          "C. Eliminar los procesos de selección.",
+          "D. Sustituir las entrevistas laborales."
+        ],
+        "correcta": 1,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una herramienta de inteligencia artificial puede ser útil para:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Tomar decisiones disciplinarias sin supervisión.",
+          "B. Definir el salario de todos los colaboradores automáticamente.",
+          "C. Apoyar la clasificación y análisis de hojas de vida.",
+          "D. Firmar contratos laborales."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de las siguientes afirmaciones sobre la inteligencia artificial es correcta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Es una herramienta que complementa el trabajo humano, pero no reemplaza el criterio profesional.",
+          "B. Siempre toma mejores decisiones que una persona.",
+          "C. Funciona sin necesidad de información.",
+          "D. Garantiza resultados perfectos."
+        ],
+        "correcta": 0,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué aspecto debe tenerse en cuenta al utilizar inteligencia artificial en Recursos Humanos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Evitar cualquier contacto con los candidatos.",
+          "B. Reemplazar completamente las entrevistas.",
+          "C. Eliminar las decisiones humanas.",
+          "D. Agilizar procesos administrativos y mejorar la eficiencia"
+        ],
+        "id": "p7",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un analista de Recursos Humanos utiliza IA para clasificar 300 hojas de vida. ¿Cuál debe ser su función posteriormente?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Contratar automáticamente a quien aparezca primero.",
+          "B. Aceptar el resultado sin revisarlo.",
+          "C. Analizar y validar las recomendaciones antes de tomar una decisión.",
+          "D. Eliminar las hojas de vida restantes."
+        ],
+        "correcta": 2,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es una ventaja del uso responsable de la IA en Recursos Humanos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Optimiza el tiempo y facilita el análisis de información.",
+          "B. Elimina la necesidad de cumplir la legislación laboral.",
+          "C. Sustituye totalmente la experiencia del profesional.",
+          "D. Garantiza contrataciones perfectas."
+        ],
+        "correcta": 0,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué principio debe mantenerse al utilizar herramientas de IA con información de los colaboradores?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Compartir la información para obtener más opiniones.",
+          "B. Utilizar los datos sin autorización.",
+          "C. Publicar los resultados para mayor transparencia.",
+          "D. Proteger la privacidad y tratar la información de manera ética y confidencial."
+        ],
+        "id": "p10",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Después del taller, ¿cuál es la mejor conclusión sobre la inteligencia artificial aplicada a Recursos Humanos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. La IA reemplazará completamente a los profesionales de RR. HH.",
+          "B. Solo sirve para empresas grandes.",
+          "C. Es una herramienta de apoyo que mejora la eficiencia cuando se utiliza con criterio humano y responsabilidad.",
+          "D. Su función principal es reducir personal."
+        ],
+        "correcta": 2,
+        "id": "p11",
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "taller-practico-de-ia-aplica-a-recursos-humanos"
+  },
+  {
+    "titulo": "IDENTIFICACION DE PELIGRO, ANALISIS Y VALORACION DE RIESGO",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es un peligro en Seguridad y Salud en el Trabajo?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Una fuente, situación o acto con potencial de causar daño.",
+          "B. Un accidente ocurrido.",
+          "C. Una enfermedad laboral confirmada.",
+          "D. Una medida de control."
+        ],
+        "correcta": 0,
+        "id": "p4",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de los siguientes es un peligro común en una oficina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Trabajo en alturas.",
+          "B. Radiación ionizante.",
+          "C. Posturas prolongadas frente al computador.",
+          "D. Explosivos."
+        ],
+        "correcta": 2,
+        "id": "p5",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "El análisis de riesgos permite principalmente:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Eliminar todos los peligros.",
+          "B. Identificar la probabilidad y consecuencias de un evento.",
+          "C. Realizar capacitaciones obligatorias.",
+          "D. Contratar más personal."
+        ],
+        "correcta": 1,
+        "id": "p6",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué debe hacer un trabajador si identifica una condición insegura?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Ignorarla si no representa riesgo inmediato.",
+          "B. Esperar a que otro la reporte.",
+          "C. Corregirla únicamente por cuenta propia.",
+          "D. Reportarla oportunamente al responsable."
+        ],
+        "id": "p7",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es una función de la brigada de emergencias frente a los riesgos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Identificar y apoyar el control de riesgos en la empresa.",
+          "C. Elaborar nómina.",
+          "B. Autorizar vacaciones.",
+          "D. Aprobar presupuestos"
+        ],
+        "correcta": 0,
+        "id": "p8",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué factor puede aumentar el riesgo de caídas en una oficina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Sillas ergonómicas.",
+          "B. Pasillos despejados.",
+          "C. Cables sueltos en zonas de circulación.",
+          "D. Buena iluminación."
+        ],
+        "correcta": 2,
+        "id": "p9",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La valoración de riesgos sirve para:",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Determinar qué riesgos requieren mayor atención.",
+          "B. Reemplazar las inspecciones.",
+          "C. Eliminar los procedimientos.",
+          "D. Reducir la jornada laboral."
+        ],
+        "correcta": 0,
+        "id": "p10",
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es una medida de control para reducir riesgos ergonómicos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "A. Aumentar la carga de trabajo.",
+          "B. Realizar pausas activas y ajustar el puesto de trabajo.",
+          "C. Trabajar sin descansos.",
+          "D. Reducir la iluminación."
+        ],
+        "correcta": 1,
+        "id": "p11",
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "identificacion-de-peligro-analisis-y-valoracion-de-riesgo"
+  },
+  {
+    "titulo": "TALLER AUTOMATIZACIÓN DE RECLUTAMIENTO",
+    "puntosTotal": 99,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es la automatización del reclutamiento?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Reemplazar completamente al equipo de Gestión Humana",
+          "Usar herramientas tecnológicas para agilizar y mejorar etapas del proceso de selección",
+          "Eliminar las entrevistas laborales",
+          "Contratar personal sin análisis previo"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué actividades del reclutamiento pueden automatizarse?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Publicación de vacantes",
+          "Recepción y clasificación de hojas de vida",
+          "Programación de entrevistas",
+          "Comunicación con candidatos",
+          "Seguimiento del proceso",
+          "Todas las anteriores"
+        ],
+        "id": "p5",
+        "correcta": 5,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un sistema ATS (Applicant Tracking System) permite:",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Administrar candidatos y procesos de selección",
+          "Realizar pagos de nómina",
+          "Controlar inventarios",
+          "Gestionar únicamente vacaciones"
+        ],
+        "id": "p6",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles beneficios aporta la automatización del reclutamiento?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Ahorro de tiempo",
+          "Mayor organización de información",
+          "Mejor seguimiento a candidatos",
+          "Reducción de tareas repetitivas",
+          "Todas las anteriores"
+        ],
+        "id": "p7",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Antes de automatizar un proceso de reclutamiento es importante",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Implementar cualquier herramienta sin análisis",
+          "Identificar necesidades, pasos y oportunidades de mejora",
+          "Eliminar todos los controles humanos",
+          "Cambiar todo el proceso de inmediato"
+        ],
+        "id": "p8",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Ordene el proceso de reclutamiento",
+        "tipo": "orden",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Publicación de vacante",
+          "Recepción de postulaciones",
+          "Entrevista y evaluación",
+          "Selección del candidato",
+          "Seguimiento y comunicación"
+        ],
+        "correcta": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": "p9",
+        "claveFuente": "orden"
+      }
+    ],
+    "id": "taller-automatizacion-de-reclutamiento"
+  },
+  {
+    "titulo": "MANEJO DE TENSIONES Y ESTRÉS",
+    "puntosTotal": 99,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es el estrés?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Una reacción del cuerpo y la mente ante situaciones que generan demanda o presión",
+          "Una enfermedad que afecta únicamente a algunas personas",
+          "Falta de motivación laboral",
+          "Un problema que siempre debe evitarse"
+        ],
+        "id": "p4",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles pueden ser fuentes de tensión en el trabajo?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Exceso de carga laboral",
+          "Cambios o incertidumbre",
+          "Falta de organización del tiempo",
+          "Conflictos interpersonales",
+          "Todas las anteriores"
+        ],
+        "id": "p5",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Identifique algunas señales de estrés",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Irritabilidad o cambios de ánimo",
+          "Dificultad para concentrarse",
+          "Cansancio constante",
+          "Alteraciones del sueño",
+          "Todas las anteriores"
+        ],
+        "id": "p6",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La autorregulación emocional consiste en",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Ignorar las emociones",
+          "Controlar y gestionar las respuestas emocionales ante diferentes situaciones",
+          "Evitar expresar cualquier sentimiento",
+          "Culpar a otros por lo que sentimos"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Cuando una situación genera tensión, una estrategia saludable es",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Reaccionar impulsivamente",
+          "Identificar la emoción y buscar una respuesta adecuada",
+          "Aumentar la preocupación",
+          "Evitar siempre hablar del tema"
+        ],
+        "id": "p8",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué acciones ayudan a regular las emociones?",
+        "tipo": "opcion",
+        "puntos": 16.5,
+        "obligatoria": true,
+        "opciones": [
+          "Respiración consciente",
+          "Pausas activas",
+          "Pensamiento positivo y realista",
+          "Comunicación asertiva",
+          "Todas las anteriores"
+        ],
+        "id": "p9",
+        "correcta": 4,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "manejo-de-tensiones-y-estres"
+  },
+  {
+    "titulo": "GESTION Y RESOLUCION POR INEXACTITUDES EN EL PAGO",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué se entiende por una inexactitud en el pago a un colaborador?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Un pago realizado correctamente según las novedades reportadas",
+          "Una diferencia entre el valor que debía recibir el colaborador y el valor pagado",
+          "Un cambio de horario laboral",
+          "Un proceso de selección de personal"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles situaciones pueden generar errores en el pago de nómina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Horas extras mal registradas",
+          "Incapacidades no aplicadas correctamente",
+          "Ausencias o permisos no reportados",
+          "Errores en datos del colaborador",
+          "Cambios salariales no actualizados",
+          "Todas las anteriores"
+        ],
+        "id": "p5",
+        "correcta": 5,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Antes de realizar un ajuste de pago, Gestión Humana debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Realizar el pago nuevamente sin revisión",
+          "Verificar soportes, novedades y cálculos realizados",
+          "Ignorar la reclamación del colaborador",
+          "Modificar registros sin evidencia"
+        ],
+        "id": "p6",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué documentos o registros pueden ser utilizados para validar una diferencia en nómina?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Reporte de asistencia",
+          "Incapacidades y licencias",
+          "Contrato laboral",
+          "Novedades autorizadas",
+          "Comprobantes de nómina",
+          "Todos los anteriores"
+        ],
+        "id": "p7",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Cuando un colaborador informa un error en su pago, la respuesta inicial debe ser",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Indicar que no hay solución",
+          "Escuchar, revisar el caso y brindar seguimiento",
+          "Remitirlo sin verificar información",
+          "Solicitarle que espere sin registro del caso"
+        ],
+        "id": "p8",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una adecuada gestión de una reclamación de nómina permite",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Mejorar la confianza del colaborador",
+          "Evitar conflictos laborales",
+          "Identificar fallas en los procesos",
+          "Fortalecer los controles internos",
+          "Todas las anteriores"
+        ],
+        "id": "p9",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Al identificar un error de pago confirmado, Gestión Humana debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Analizar la causa del error",
+          "Gestionar la corrección correspondiente",
+          "Dejar evidencia del ajuste realizado",
+          "Todas las anteriores"
+        ],
+        "id": "p10",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante documentar las reclamaciones relacionadas con pagos?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Porque permite verificar que la información y los soportes sean correctos antes de realizar cualquier modificación",
+          "Porque evita la duplicidad de pagos y garantiza la transparencia del proceso",
+          "Porque ayuda a identificar el origen de las diferencias o inconsistencias presentadas",
+          "Todas las anteriores"
+        ],
+        "id": "p11",
+        "correcta": 3,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "gestion-y-resolucion-por-inexactitudes-en-el-pago"
+  },
+  {
+    "titulo": "FEEDBACK Y FEEDFORWARD",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es el Feedback?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Una crítica sin explicación sobre el desempeño de una persona",
+          "Una sanción disciplinaria",
+          "Una retroalimentación que permite reconocer fortalezas y oportunidades de mejora",
+          "Una evaluación únicamente de resultados finales"
+        ],
+        "id": "p4",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el objetivo principal del Feedback?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Buscar culpables ante un error",
+          "Mejorar el desempeño, la comunicación y el desarrollo de las personas",
+          "Generar conflictos en el equipo",
+          "Comparar colaboradores"
+        ],
+        "id": "p5",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué característica debe tener un buen Feedback?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Ser oportuno, claro y respetuoso",
+          "Realizarse únicamente una vez al año",
+          "Basarse en opiniones personales",
+          "Evitar hablar de mejoras"
+        ],
+        "id": "p6",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué es el Feedforward?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Revisar únicamente errores del pasado",
+          "Dar recomendaciones y acciones enfocadas en mejorar el futuro",
+          "Evaluar solamente resultados negativos",
+          "Reemplazar todas las evaluaciones laborales"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La diferencia principal entre Feedback y Feedforward es",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "El Feedback se enfoca en lo ocurrido y el Feedforward en acciones futuras",
+          "Ambos significan exactamente lo mismo",
+          "El Feedforward solo sirve para sancionar",
+          "El Feedback no busca mejorar"
+        ],
+        "id": "p8",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Al dar Feedback, es recomendable",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Hablar desde hechos observables y situaciones concretas",
+          "Hacer comentarios generales sin ejemplos",
+          "Esperar mucho tiempo para comunicarlo",
+          "Evitar escuchar a la otra persona"
+        ],
+        "id": "p9",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál de estas frases representa un Feedforward adecuado?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "\"Siempre haces todo mal\"",
+          "\"Debiste haberlo hecho diferente\"",
+          "\"Para la próxima oportunidad podemos aplicar esta estrategia para mejorar el resultado\"",
+          "\"No hay nada que mejorar\""
+        ],
+        "id": "p10",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Recibir Feedback permite",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Identificar oportunidades de crecimiento y fortalecer habilidades",
+          "Generar únicamente correcciones negativas",
+          "Evitar cambios",
+          "Eliminar la comunicación del equipo"
+        ],
+        "id": "p11",
+        "correcta": 0,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "feedback-y-feedforward"
+  },
+  {
+    "titulo": "PREPARACION DE MOTOS (VIAJE SEGURO)",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "Antes de iniciar un viaje en motocicleta es importante realizar",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Solo revisar el combustible",
+          "Una inspección preventiva de la motocicleta",
+          "Encender la moto y salir inmediatamente",
+          "Revisar únicamente los documentos"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué elementos deben revisarse antes de conducir?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Estado de las llantas",
+          "Frenos",
+          "Luces direccionales y stop",
+          "Espejos",
+          "Todas las anteriores"
+        ],
+        "id": "p5",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una llanta en mal estado puede generar",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Mayor estabilidad",
+          "Menor consumo de combustible",
+          "Pérdida de control y riesgo de accidente",
+          "Mejor frenado"
+        ],
+        "id": "p6",
+        "correcta": 2,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "El uso del casco certificado es importante porque",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Es un requisito solamente de la empresa",
+          "Reduce el riesgo de lesiones graves en caso de accidente",
+          "Evita multas únicamente",
+          "No influye en la seguridad"
+        ],
+        "id": "p7",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Además del casco, un conductor seguro debe utilizar",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Guantes",
+          "Protección adecuada para el cuerpo",
+          "Calzado apropiado",
+          "Elementos reflectivos",
+          "Todos los anteriores"
+        ],
+        "id": "p8",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Una práctica segura durante la conducción es",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Exceder la velocidad para cumplir entregas",
+          "Mantener distancia de seguridad con otros vehículos",
+          "Usar el celular mientras conduce",
+          "Conducir entre vehículos sin precaución"
+        ],
+        "id": "p9",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "En condiciones de lluvia el conductor debe",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Reducir velocidad",
+          "Aumentar distancia de seguridad",
+          "Frenar suavemente",
+          "Conducir con mayor precaución",
+          "Todas las anteriores"
+        ],
+        "id": "p10",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuáles factores aumentan el riesgo de accidente en motocicleta?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Fatiga",
+          "Distracciones",
+          "Exceso de velocidad",
+          "Falta de mantenimiento",
+          "Todas las anteriores"
+        ],
+        "id": "p11",
+        "correcta": 4,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "preparacion-de-motos-viaje-seguro"
+  },
+  {
+    "titulo": "PRESENTACIÓN DE INFORMACIÓN FINANCIERA",
+    "puntosTotal": 100,
+    "codigo": null,
+    "version": null,
+    "preguntas": [
+      {
+        "texto": "Nombre y apellido",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Proceso",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "procesos",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "¿Qué cuestionario deseas aplicar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Qué es la información financiera?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Información únicamente relacionada con impuestos",
+          "Datos contables que reflejan la situación económica y financiera de una organización",
+          "Reportes comerciales sin relación contable",
+          "Información de recursos humanos"
+        ],
+        "id": "p4",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Cuál es el objetivo principal de los estados financieros?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Registrar únicamente las ventas",
+          "Mostrar información útil para la toma de decisiones",
+          "Controlar solamente los inventarios",
+          "Calcular salarios"
+        ],
+        "id": "p5",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Por qué es importante registrar las operaciones económicas de manera oportuna?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Para cumplir únicamente con requisitos internos",
+          "Para mantener información confiable y actualizada",
+          "Para evitar hacer informes",
+          "Para reemplazar los controles administrativos"
+        ],
+        "id": "p6",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Un registro contable adecuado debe ser",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Claro",
+          "Ordenado",
+          "Basado en soportes",
+          "Todas las anteriores"
+        ],
+        "id": "p7",
+        "correcta": 3,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "¿Qué información presenta el estado de situación financiera?",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Ingresos y gastos del periodo",
+          "Activos, pasivos y patrimonio de una organización",
+          "Únicamente movimientos bancarios",
+          "Información de clientes"
+        ],
+        "id": "p8",
+        "correcta": 1,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "El estado de resultados permite conocer",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "La rentabilidad o pérdida de un periodo",
+          "Solo las obligaciones financieras",
+          "Los activos físicos",
+          "La estructura organizacional"
+        ],
+        "id": "p9",
+        "correcta": 0,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "La información financiera debe cumplir principalmente con características de",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Confiabilidad",
+          "Relevancia",
+          "Comprensibilidad",
+          "Comparabilidad",
+          "Todas las anteriores"
+        ],
+        "id": "p10",
+        "correcta": 4,
+        "claveFuente": "forms"
+      },
+      {
+        "texto": "Antes de tomar una decisión financiera es recomendable analizar",
+        "tipo": "opcion",
+        "puntos": 12.5,
+        "obligatoria": true,
+        "opciones": [
+          "Ingresos",
+          "Gastos",
+          "Liquidez",
+          "Endeudamiento",
+          "Todas las anteriores"
+        ],
+        "id": "p11",
+        "correcta": 4,
+        "claveFuente": "forms"
+      }
+    ],
+    "id": "presentacion-de-informacion-financiera"
+  },
+  {
+    "titulo": "VERIFICACIÓN DE LA EFICACIA DE LAS CAPACITACIONES",
+    "puntosTotal": null,
+    "codigo": "FOR-GH-023",
+    "version": "2.0",
+    "preguntas": [
+      {
+        "texto": "Tema",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p1"
+      },
+      {
+        "texto": "Facilitador o Docente",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "catalogo": "facilitadores",
+        "permiteOtro": true,
+        "id": "p2"
+      },
+      {
+        "texto": "Colaborador",
+        "tipo": "texto",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [],
+        "id": "p3"
+      },
+      {
+        "texto": "¿Cuestionario a verificar?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Pre evaluación (antes de la capacitación)",
+          "Test general",
+          "Post evaluación (después de la capacitación)"
+        ],
+        "id": "p4"
+      },
+      {
+        "texto": "¿Cual es el tiempo mínimo con el que un colaborador debe presentar su solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "El mismo día del permiso",
+          "24 horas antes",
+          "48 horas antes",
+          "Una semana antes"
+        ],
+        "seccion": {
+          "nombre": "Sección 2",
+          "descripcion": "SISTEMA DE PUNTUACIÓN"
+        },
+        "id": "p5"
+      },
+      {
+        "texto": "¿Quien debe velar y aprobar la solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "El área de Recursos Humanos",
+          "El jefe inmediato",
+          "Un compañero de trabajo",
+          "El comité de Bienestar"
+        ],
+        "id": "p6"
+      },
+      {
+        "texto": "¿cual es la forma correcta de marcar la solicitud de permiso?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "Verbalmente al jefe",
+          "Por correo electrónico sin formato",
+          "En el formulario inicial establecido",
+          "En un mensaje de Whatsapp"
+        ],
+        "id": "p7"
+      },
+      {
+        "texto": "¿Que debe incluir siempre el colaborador en su solicitud?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "El motivo del permiso",
+          "El nombre de un compañero que lo reemplazará",
+          "Una copia de su documento de identidad",
+          "La firma del jefe inmediato"
+        ],
+        "id": "p8"
+      },
+      {
+        "texto": "¿Que ocurre si un colaborador no respeta los tiempos estipulados para la solicitud?",
+        "tipo": "opcion",
+        "puntos": 0,
+        "obligatoria": true,
+        "opciones": [
+          "El permiso se aprueba automaticamente",
+          "El permiso puede ser rechazado",
+          "El colaborador recibe un bono de puntualidad",
+          "No ocurre nada"
+        ],
+        "id": "p9"
+      }
+    ],
+    "id": "verificacion-de-la-eficacia-de-las-capacitaciones"
+  }
+]

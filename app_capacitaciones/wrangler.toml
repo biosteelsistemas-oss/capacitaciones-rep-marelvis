@@ -1,0 +1,8 @@
+name = "seguimiento-capacitaciones"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "capacitaciones-biosteel"
+database_id = "82b39fde-bb60-46ca-8b1d-9046cf85407d"
